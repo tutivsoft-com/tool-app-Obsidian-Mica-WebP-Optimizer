@@ -2,9 +2,9 @@
 
 Convert supported PNG and JPEG images to WebP locally and update safe note references.
 
-## Preparing version 3.4.93
+## Release 3.4.93
 
-Preserves runtime error reporting while avoiding duplicate conversion failure reports. Local build and tests passed. Community publication is pending.
+Preserves runtime error reporting while avoiding duplicate conversion failure reports. Local build and tests passed. [Published on GitHub](https://github.com/tutivsoft-com/tool-app-Obsidian-Mica-WebP-Optimizer/releases/tag/3.4.93) and confirmed in Obsidian Community on 4 December 2026.
 
 ## Use
 
