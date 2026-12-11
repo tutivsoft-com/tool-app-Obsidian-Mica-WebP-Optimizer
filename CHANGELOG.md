@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.4.93 - 4 December 2026
+
+Reports conversion failures once while keeping runtime error reporting.
+
 ## 3.4.89 - 28 November 2026
 
 Improves image conversion, preserves Markdown code and valid image links, and detects animated PNG chunks.
